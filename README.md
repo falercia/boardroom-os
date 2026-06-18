@@ -1,5 +1,7 @@
 # Boardroom OS
 
+![Boardroom OS — 25 AI agents debate your idea and decide](assets/hero.png)
+
 **A 25-agent AI board of directors that stress-tests your startup idea — and tells you whether to build, pivot, research more, or kill it.**
 
 Most "AI feedback" on ideas is a cheerleader. It agrees with you, lists some generic pros and cons, and sends you off feeling good. That's worthless. Real decisions get made when smart people with different incentives argue, demand evidence, try to kill the idea, and only *then* agree on something.
@@ -23,6 +25,8 @@ It does this through eight mandatory phases, including a **Controlled Destructio
 ---
 
 ## How it works
+
+![The eight phases of Boardroom OS](assets/how-it-works.png)
 
 The system runs your idea through eight phases:
 
@@ -96,13 +100,9 @@ Each agent is a self-contained operating system: identity, mission, what it eval
 
 ---
 
-## A note on language
-
-The constitution and agent prompts are written in **Brazilian Portuguese** — that's the original, battle-tested wording. They work well in any language model regardless of the language you ask your question in; the model will respond in whatever language you use. An English translation of the agents is on the roadmap. PRs welcome.
-
----
-
 ## Want it as a live product?
+
+![Three ways to use Boardroom OS](assets/funnel.png)
 
 Boardroom OS is the open kernel. If you'd rather watch the board debate **live, turn by turn** — with scores updating in real time, a risk heatmap, a downloadable verdict (PDF), and your idea portfolio tracked over time — there's a hosted version that runs the whole thing for you, no setup, no keys:
 
